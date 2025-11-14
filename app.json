@@ -1,0 +1,31 @@
+{
+  "pages": [
+    "pages/recipeList/recipeList",
+    "pages/addRecipe/addRecipe"
+  ],
+  "window": {
+    "navigationBarTitleText": "我的菜谱",
+    "navigationBarBackgroundColor": "#FFA500",
+    "navigationBarTextStyle": "white"
+  },
+  "tabBar": {
+    "color": "#666",
+    "selectedColor": "#FFA500",
+    "borderStyle": "white",
+    "list": [
+      {
+        "pagePath": "pages/recipeList/recipeList",
+        "text": "菜谱",
+        "iconPath": "images/book.png",
+        "selectedIconPath": "images/book_active.png"
+      },
+      {
+        "pagePath": "pages/addRecipe/addRecipe",
+        "text": "新建",
+        "iconPath": "images/add.png",
+        "selectedIconPath": "images/add_active.png"
+      }
+    ]
+  },
+  "sitemapLocation": "sitemap.json"
+}

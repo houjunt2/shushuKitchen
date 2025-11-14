@@ -1,0 +1,23 @@
+<view class="container">
+  <view class="header">我的菜谱</view>
+
+  <block wx:if="{{recipes.length === 0}}">
+    <view class="empty">还没有菜谱，点击下方“新建”添加吧！</view>
+  </block>
+
+  <block wx:for="{{recipes}}" wx:key="index">
+    <view class="recipe-card">
+      <text class="recipe-name">{{item.name}}</text>
+
+      <view class="section-title">原材料：</view>
+      <block wx:for="{{item.ingredients}}" wx:key="idx">
+        <view class="ingredient">{{item.name}} - {{item.amount}}{{item.unit}}</view>
+      </block>
+
+      <view class="section-title">步骤：</view>
+      <block wx:for="{{item.steps}}" wx:key="idx">
+        <view class="step">{{index + 1}}. {{item}}</view>
+      </block>
+    </view>
+  </block>
+</view>

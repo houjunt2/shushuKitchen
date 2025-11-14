@@ -1,0 +1,25 @@
+<view class="container">
+  <input class="title-input" placeholder="请输入菜名" bindinput="onNameInput" value="{{name}}" />
+
+  <view class="section">
+    <view class="section-title">原材料</view>
+    <block wx:for="{{ingredients}}" wx:key="index">
+      <view class="row">
+        <input placeholder="食材" bindinput="onIngredientNameInput" data-index="{{index}}" value="{{item.name}}" />
+        <input placeholder="数量" bindinput="onIngredientAmountInput" data-index="{{index}}" value="{{item.amount}}" />
+        <input placeholder="单位" bindinput="onIngredientUnitInput" data-index="{{index}}" value="{{item.unit}}" />
+      </view>
+    </block>
+    <button bindtap="addIngredient">+ 添加原材料</button>
+  </view>
+
+  <view class="section">
+    <view class="section-title">步骤</view>
+    <block wx:for="{{steps}}" wx:key="index">
+      <textarea placeholder="输入步骤" bindinput="onStepInput" data-index="{{index}}" value="{{item}}" />
+    </block>
+    <button bindtap="addStep">+ 添加步骤</button>
+  </view>
+
+  <button class="save-btn" bindtap="onSave">保存菜谱</button>
+</view>

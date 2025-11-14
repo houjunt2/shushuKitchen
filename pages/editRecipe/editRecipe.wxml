@@ -1,0 +1,17 @@
+<view class="container">
+  <input value="{{name}}" placeholder="菜名" bindinput="onNameInput" />
+  <view class="ingredients">
+    <block wx:for="{{ingredients}}" wx:key="index">
+      <view class="ingredient">
+        <input placeholder="名称" data-index="{{index}}" bindinput="onIngredientNameInput" value="{{item.name}}" />
+        <input placeholder="用量" data-index="{{index}}" bindinput="onIngredientAmountInput" value="{{item.amount}}" />
+        <button data-index="{{index}}" bindtap="removeIngredient" size="mini" type="warn">删除</button>
+      </view>
+    </block>
+    <button bindtap="addIngredient">+ 添加原材料</button>
+  </view>
+
+  <textarea placeholder="制作步骤" bindinput="onStepsInput" value="{{steps}}" />
+  <button bindtap="updateRecipe">保存修改</button>
+  <button bindtap="deleteRecipe" type="warn">删除菜谱</button>
+</view>

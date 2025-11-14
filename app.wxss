@@ -1,0 +1,26 @@
+.container {
+  padding: 15px;
+}
+.section {
+  margin-top: 20px;
+}
+input, textarea {
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  margin: 5px 0;
+  padding: 8px;
+  width: 100%;
+}
+button {
+  margin-top: 10px;
+  background-color: #FFA500;
+  color: white;
+}
+.recipe-item {
+  border-bottom: 1px solid #ddd;
+  padding: 10px 0;
+}
+.title {
+  font-weight: bold;
+  font-size: 16px;
+}
